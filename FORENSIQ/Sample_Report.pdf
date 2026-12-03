@@ -1,0 +1,184 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 3 /Kids [4 0 R 6 0 R 8 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F 3 0 R >> >> /Contents 5 0 R >>
+endobj
+5 0 obj
+<< /Length 3267 >>
+stream
+0.04 0.12 0.19 rg 0 784 595 58 re f BT /F 14 Tf 1 1 1 rg 38 808 Td (FORENSIQ   /   CASE REPORT) Tj ET BT /F 9 Tf 0.08 0.15 0.2 rg 38 762 Td 14 TL
+(FORENSIQ | Investigation report) Tj T*
+(Case FQ-e5b4137cae55  /  Rules and application v1.0) Tj T*
+(Generated 2026-12-03T12:27:55+00:00) Tj T*
+(Title: Campus lab · synthetic investigation) Tj T*
+(Investigator: Demo examiner) Tj T*
+(Date: 2026-12-03) Tj T*
+(Source: Fictional campus lab) Tj T*
+(Description: Synthetic activity from two independent lab exports.) Tj T*
+(Notes:) Tj T*
+(Status: Open) Tj T*
+(EVIDENCE INVENTORY) Tj T*
+(EV-2e666bd01c6d0f | auth.csv | 4506 bytes | Identity service | 2026-12-03T12:27:55+00:00) Tj T*
+(Import SHA-256 9ff98ef0f7bdea561ca376649a25ced18e9ac150b282775f2fabd873a111aa2c) Tj T*
+(Verified SHA-256 9ff98ef0f7bdea561ca376649a25ced18e9ac150b282775f2fabd873a111aa2c | Verified) Tj T*
+(| 2026-12-03T12:27:55+00:00) Tj T*
+(EV-7c05745acb4c75 | network.csv | 5155 bytes | Gateway sensor | 2026-12-03T12:27:55+00:00) Tj T*
+(Import SHA-256 3789e219df188b95140a3a43d652ecc0e653fb6ed40c3b26db3286ac0de3b14c) Tj T*
+(Verified SHA-256 3789e219df188b95140a3a43d652ecc0e653fb6ed40c3b26db3286ac0de3b14c | Verified) Tj T*
+(| 2026-12-03T12:27:55+00:00) Tj T*
+(ANALYSIS SUMMARY) Tj T*
+(137 parsed records; 9 findings. {'High': 6, 'Medium': 2, 'Low': 1}) Tj T*
+(High | 70/100 | EV-2e666bd01c6d0f-65 | auth | 2026-12-03T10:10:00+00:00) Tj T*
+(Observed in auth.csv record 65 \(Identity service\): {"username": "lab-user", "status":) Tj T*
+("failed", "ip": "203.0.113.42"}) Tj T*
+(  +40 IOC: 203.0.113.42) Tj T*
+(  +15 Frequency: 6 matching records in one calendar minute \(threshold 5\).) Tj T*
+(  +15 Corroboration: Same test IP and UTC minute in network.csv, record 65 \(Gateway sensor\).) Tj T*
+(Review: Confirmed | Synthetic exercise: compared the recorded IP and UTC minute with the) Tj T*
+(gateway record.) Tj T*
+(High | 70/100 | EV-2e666bd01c6d0f-66 | auth | 2026-12-03T10:10:01+00:00) Tj T*
+(Observed in auth.csv record 66 \(Identity service\): {"username": "lab-user", "status":) Tj T*
+("failed", "ip": "203.0.113.42"}) Tj T*
+(  +40 IOC: 203.0.113.42) Tj T*
+(  +15 Frequency: 6 matching records in one calendar minute \(threshold 5\).) Tj T*
+(  +15 Corroboration: Same test IP and UTC minute in network.csv, record 65 \(Gateway sensor\).) Tj T*
+(Review: Needs Review |) Tj T*
+(High | 70/100 | EV-2e666bd01c6d0f-67 | auth | 2026-12-03T10:10:02+00:00) Tj T*
+(Observed in auth.csv record 67 \(Identity service\): {"username": "lab-user", "status":) Tj T*
+("failed", "ip": "203.0.113.42"}) Tj T*
+(  +40 IOC: 203.0.113.42) Tj T*
+(  +15 Frequency: 6 matching records in one calendar minute \(threshold 5\).) Tj T*
+(  +15 Corroboration: Same test IP and UTC minute in network.csv, record 65 \(Gateway sensor\).) Tj T*
+(Review: Needs Review |) Tj T*
+(High | 70/100 | EV-2e666bd01c6d0f-68 | auth | 2026-12-03T10:10:03+00:00) Tj T*
+(Observed in auth.csv record 68 \(Identity service\): {"username": "lab-user", "status":) Tj T*
+("failed", "ip": "203.0.113.42"}) Tj T*
+(  +40 IOC: 203.0.113.42) Tj T*
+(  +15 Frequency: 6 matching records in one calendar minute \(threshold 5\).) Tj T*
+(  +15 Corroboration: Same test IP and UTC minute in network.csv, record 65 \(Gateway sensor\).) Tj T*
+(Page 1 of 3) Tj T*
+ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F 3 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 3627 >>
+stream
+0.04 0.12 0.19 rg 0 784 595 58 re f BT /F 14 Tf 1 1 1 rg 38 808 Td (FORENSIQ   /   CASE REPORT) Tj ET BT /F 9 Tf 0.08 0.15 0.2 rg 38 762 Td 14 TL
+(Review: Needs Review |) Tj T*
+(High | 70/100 | EV-2e666bd01c6d0f-69 | auth | 2026-12-03T10:10:04+00:00) Tj T*
+(Observed in auth.csv record 69 \(Identity service\): {"username": "lab-user", "status":) Tj T*
+("failed", "ip": "203.0.113.42"}) Tj T*
+(  +40 IOC: 203.0.113.42) Tj T*
+(  +15 Frequency: 6 matching records in one calendar minute \(threshold 5\).) Tj T*
+(  +15 Corroboration: Same test IP and UTC minute in network.csv, record 65 \(Gateway sensor\).) Tj T*
+(Review: Needs Review |) Tj T*
+(High | 70/100 | EV-2e666bd01c6d0f-70 | auth | 2026-12-03T10:10:05+00:00) Tj T*
+(Observed in auth.csv record 70 \(Identity service\): {"username": "lab-user", "status":) Tj T*
+("failed", "ip": "203.0.113.42"}) Tj T*
+(  +40 IOC: 203.0.113.42) Tj T*
+(  +15 Frequency: 6 matching records in one calendar minute \(threshold 5\).) Tj T*
+(  +15 Corroboration: Same test IP and UTC minute in network.csv, record 65 \(Gateway sensor\).) Tj T*
+(Review: Needs Review |) Tj T*
+(Medium | 55/100 | EV-7c05745acb4c75-65 | network | 2026-12-03T10:10:00+00:00) Tj T*
+(Observed in network.csv record 65 \(Gateway sensor\): {"username": "lab-user", "ip":) Tj T*
+("203.0.113.42"}) Tj T*
+(  +40 IOC: 203.0.113.42) Tj T*
+(  +15 Corroboration: Same test IP and UTC minute in auth.csv, record 70 \(Identity service\).) Tj T*
+(Review: Needs Review |) Tj T*
+(Medium | 40/100 | EV-7c05745acb4c75-66 | network | 2026-12-03T10:20:00+00:00) Tj T*
+(Observed in network.csv record 66 \(Gateway sensor\): {"username": "lab-user", "ip":) Tj T*
+("192.0.2.8", "domain": "beacon.example.test"}) Tj T*
+(  +40 IOC: beacon.example.test) Tj T*
+(Review: Needs Review |) Tj T*
+(Low | 30/100 | EV-2e666bd01c6d0f-71 | startup_entry | 2026-12-03T10:21:00+00:00) Tj T*
+(Observed in auth.csv record 71 \(Identity service\): {"username": "lab-user", "file_path":) Tj T*
+("/tmp/lab-helper"}) Tj T*
+(  +20 Persistence: Export explicitly records a startup entry.) Tj T*
+(  +10 Location: Recorded path is in a configured temporary directory.) Tj T*
+(Review: Needs Review |) Tj T*
+(TIMELINE | first 12 ordered records) Tj T*
+(2026-12-03T09:00:00+00:00 \(UTC\) | auth | Identity service | auth.csv #1 | Unflagged) Tj T*
+(2026-12-03T09:00:00+00:00 \(UTC\) | network | Gateway sensor | network.csv #1 | Unflagged) Tj T*
+(2026-12-03T09:01:00+00:00 \(UTC\) | auth | Identity service | auth.csv #2 | Unflagged) Tj T*
+(2026-12-03T09:01:00+00:00 \(UTC\) | network | Gateway sensor | network.csv #2 | Unflagged) Tj T*
+(2026-12-03T09:02:00+00:00 \(UTC\) | auth | Identity service | auth.csv #3 | Unflagged) Tj T*
+(2026-12-03T09:02:00+00:00 \(UTC\) | network | Gateway sensor | network.csv #3 | Unflagged) Tj T*
+(2026-12-03T09:03:00+00:00 \(UTC\) | auth | Identity service | auth.csv #4 | Unflagged) Tj T*
+(2026-12-03T09:03:00+00:00 \(UTC\) | network | Gateway sensor | network.csv #4 | Unflagged) Tj T*
+(2026-12-03T09:04:00+00:00 \(UTC\) | auth | Identity service | auth.csv #5 | Unflagged) Tj T*
+(2026-12-03T09:04:00+00:00 \(UTC\) | network | Gateway sensor | network.csv #5 | Unflagged) Tj T*
+(2026-12-03T09:05:00+00:00 \(UTC\) | auth | Identity service | auth.csv #6 | Unflagged) Tj T*
+(2026-12-03T09:05:00+00:00 \(UTC\) | network | Gateway sensor | network.csv #6 | Unflagged) Tj T*
+(CHAIN OF CUSTODY) Tj T*
+(2026-12-03T12:27:55+00:00 | Demo examiner | Case created | Campus lab · synthetic) Tj T*
+(investigation) Tj T*
+(2026-12-03T12:27:55+00:00 | Demo examiner | Evidence import | EV-2e666bd01c6d0f | auth.csv |) Tj T*
+(Page 2 of 3) Tj T*
+ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F 3 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 2141 >>
+stream
+0.04 0.12 0.19 rg 0 784 595 58 re f BT /F 14 Tf 1 1 1 rg 38 808 Td (FORENSIQ   /   CASE REPORT) Tj ET BT /F 9 Tf 0.08 0.15 0.2 rg 38 762 Td 14 TL
+(Identity service) Tj T*
+(2026-12-03T12:27:55+00:00 | Demo examiner | SHA-256 calculated | EV-2e666bd01c6d0f |) Tj T*
+(9ff98ef0f7bdea561ca376649a25ced18e9ac150b282775f2fabd873a111aa2c) Tj T*
+(2026-12-03T12:27:55+00:00 | Demo examiner | Integrity verification | EV-2e666bd01c6d0f |) Tj T*
+(Verified | 9ff98ef0f7bdea561ca376649a25ced18e9ac150b282775f2fabd873a111aa2c) Tj T*
+(2026-12-03T12:27:55+00:00 | Demo examiner | Evidence import | EV-7c05745acb4c75 |) Tj T*
+(network.csv | Gateway sensor) Tj T*
+(2026-12-03T12:27:55+00:00 | Demo examiner | SHA-256 calculated | EV-7c05745acb4c75 |) Tj T*
+(3789e219df188b95140a3a43d652ecc0e653fb6ed40c3b26db3286ac0de3b14c) Tj T*
+(2026-12-03T12:27:55+00:00 | Demo examiner | Integrity verification | EV-7c05745acb4c75 |) Tj T*
+(Verified | 3789e219df188b95140a3a43d652ecc0e653fb6ed40c3b26db3286ac0de3b14c) Tj T*
+(2026-12-03T12:27:55+00:00 | Demo examiner | Integrity verification | EV-2e666bd01c6d0f |) Tj T*
+(Verified | 9ff98ef0f7bdea561ca376649a25ced18e9ac150b282775f2fabd873a111aa2c) Tj T*
+(2026-12-03T12:27:55+00:00 | Demo examiner | Integrity verification | EV-7c05745acb4c75 |) Tj T*
+(Verified | 3789e219df188b95140a3a43d652ecc0e653fb6ed40c3b26db3286ac0de3b14c) Tj T*
+(2026-12-03T12:27:55+00:00 | Demo examiner | Analysis completed | Rules v1.0 | 137 records |) Tj T*
+(9 findings) Tj T*
+(2026-12-03T12:27:55+00:00 | Demo examiner | Finding review | EV-2e666bd01c6d0f-65 |) Tj T*
+(Confirmed | Synthetic exercise: compared the recorded IP and UTC minute with the gateway) Tj T*
+(record.) Tj T*
+(2026-12-03T12:27:55+00:00 | Demo examiner | Report generated | PDF) Tj T*
+(SCOPE AND LIMITATIONS) Tj T*
+(Authorized local exports only. RAW/IMG metadata and hashes only. Synthetic indicators and) Tj T*
+(heuristic scores require examiner review. A matching hash establishes byte identity at) Tj T*
+(verification time. Source independence relies on examiner labels. Timezone-unknown events) Tj T*
+(have a separate local-time ordering.) Tj T*
+(Page 3 of 3) Tj T*
+ET
+endstream
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000127 00000 n 
+0000000222 00000 n 
+0000000347 00000 n 
+0000003666 00000 n 
+0000003791 00000 n 
+0000007470 00000 n 
+0000007595 00000 n 
+trailer
+<< /Size 10 /Root 1 0 R >>
+startxref
+9788
+%%EOF

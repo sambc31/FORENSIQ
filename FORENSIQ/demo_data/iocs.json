@@ -1,0 +1,17 @@
+[
+  {
+    "type": "ip",
+    "value": "203.0.113.42",
+    "description": "Synthetic cross-source test address"
+  },
+  {
+    "type": "domain",
+    "value": "beacon.example.test",
+    "description": "Fictional network indicator"
+  },
+  {
+    "type": "file_hash",
+    "value": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "description": "Synthetic SHA-256 field fixture"
+  }
+]
